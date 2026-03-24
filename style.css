@@ -1,0 +1,162 @@
+* { /*a todo el documento*/
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+:root {
+  --rosa-claro: #fce4ec;    
+  --rosa-medio: #f48fb1;    
+  --dorado: #c9a96e;        
+  --gris-oscuro: #3d3d3d;   
+  --texto: #444;            
+}
+.hero {
+    background-image: url('images/header-medicina-estetica.webp');
+    background-size: cover;
+    background-position: center;
+    height: 280px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.hero h1 {
+    color: white;
+    font-size: 2.8rem;
+    letter-spacing: 3px;                   
+    text-shadow: 2px 2px 8px rgba(0,0,0,0.6);
+}
+.hero p {
+    color: #f372b0;           
+    font-size: 1.1rem;
+    margin-top: 8px;
+    letter-spacing: 1px;
+}
+.navbar {
+    background-color: #2c2c2c; 
+    display: flex;
+    justify-content: space-around; 
+    align-items: center;
+    padding: 14px 0;
+}
+.navbar a {
+    color: #e8c4d4;           
+    text-decoration: none;    
+    font-size: 0.95rem;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+.navbar a:hover {
+    color: var(--dorado);
+}
+.titulo-seccion {
+    text-align: center;
+    color: var(--dorado);     
+    font-size: 1.6rem;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    padding: 25px 0 18px 0;
+}
+.quienes {
+    background-color: var(--rosa-claro); 
+    padding: 20px 50px 50px 50px;
+}
+.quienes-contenido {
+    display: flex;
+    flex-direction: row;       
+    align-items: center;       
+    gap: 40px;                 
+}
+.quienes-contenido img {
+    width: 380px;             
+    height: auto;              
+    border-radius: 8px;        
+    box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+}
+.quienes-texto h3 {
+    font-size: 1.2rem;
+    color: #333;
+    margin-bottom: 12px;
+}
+.quienes-texto p {
+    font-size: 0.95rem;
+    color: var(--texto);
+    line-height: 1.7;
+}
+.opiniones {
+    background-color: #fff;
+    padding: 20px 50px 50px 50px;
+}
+.opiniones-contenido {
+    display: flex;
+    flex-direction: row; /*hace q esten en la misma linea*/
+    justify-content: center;   
+    gap: 60px;/*para un espacio entre tarjetas*/                
+    flex-wrap: wrap;
+    align-items: flex-start
+}
+.cliente {
+    display: flex;
+    flex-direction: column;    
+    align-items: center;       
+    text-align: center;
+    width: 200px;
+}
+.cliente img {
+    width: 140px;
+    height: 140px;
+    border-radius: 50%;/*hace la imagen circular*/       
+    object-fit: cover;         
+    border: 3px solid var(--rosa-medio); 
+    margin-bottom: 10px;
+}
+.nombre-cliente {
+    font-weight: bold;
+    color: var(--dorado);      
+    margin-bottom: 6px;
+}
+.cliente p{
+    font-size: 0.88rem;
+    color: #555;
+    font-style: italic;        
+    line-height: 1.5;
+}
+.footer {
+    background-color: var(--gris-oscuro);
+    color: white;
+
+    display: flex;
+    justify-content: space-around; /*3 columnas uniformes*/
+    align-items: flex-start;       
+    padding: 35px 50px;
+    flex-wrap: wrap;               
+    gap: 20px;
+}
+.footer-columna {
+    display: flex;
+    flex-direction: column;    
+    align-items: center;       
+    gap: 7px;
+    text-align: center;
+}
+.footer-columna h4 {
+    color: var(--dorado);      
+    margin-bottom: 5px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+.footer-columna a {
+    color: #f0c0d0;         
+    text-decoration: none;
+    font-size: 0.9rem;
+}
+.footer-columna a:hover {
+    color: var(--dorado);      
+}
+.footer-columna p {
+    font-size: 0.9rem;
+    color: #ccc;
+}
+
+
